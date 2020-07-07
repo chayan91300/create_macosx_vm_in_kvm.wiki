@@ -22,9 +22,4 @@ KVM convertit Linux en hyperviseur de type 1 (métal nu) et nécessite un proces
 
 * Un ordinateur Mac n’est PAS requis.
 
-## les arbres
-
-Il y a  trois types :
-* un
-* deux
 
