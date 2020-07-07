@@ -12,12 +12,19 @@ La machine virtuelle basée sur le noyau (KVM) est un module de virtualisation d
 
 KVM convertit Linux en hyperviseur de type 1 (métal nu) et nécessite un processeur avec des extensions de virtualisation matérielle, comme Intel VT ou AMD-V.
 
-DEPENDENCES
+## DEPENDENCES
 
-Qemu 3.1 ou version ultérieure.
-Python3.
+* Qemu 3.1 ou version ultérieure.
 
-pip. Modules KVM activés.
+* Python3.
 
-Un ordinateur Mac n’est PAS requis
+* pip. Modules KVM activés.
+
+* Un ordinateur Mac n’est PAS requis.
+
+## les arbres
+
+Il y a  trois types :
+* un
+* deux
 
