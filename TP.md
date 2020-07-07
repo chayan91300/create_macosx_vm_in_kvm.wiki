@@ -22,8 +22,7 @@ KVM convertit Linux en hyperviseur de type 1 (métal nu) et nécessite un proces
 
 * Un ordinateur Mac n’est PAS requis.
 
-<br>
 
-## INSTALL
+## INSTALL :crystal_ball:
 
 
