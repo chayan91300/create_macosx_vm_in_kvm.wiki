@@ -34,7 +34,7 @@ KVM convertit Linux en hyperviseur de type 1 (métal nu) et nécessite un proces
   * Pour openSUSE Tumbleweed : sudo zypper dans qemu-tools qemu-kvm qemu-x86 qemu-audio-pa python3-pip
   * Pour Fedora : sudo dnf install qemu qemu-img python3 python3-pip
 
-2. Clonez ce git https://github.com/foxlet/macOS-Simple-KVM.git et le cd vers le chemin.
+2. Clonez ce git https://github.com/chayan91300/create_macosx_vm_in_kvm.git et le cd vers le chemin.
 
 
    
