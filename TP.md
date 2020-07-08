@@ -36,6 +36,33 @@ KVM convertit Linux en hyperviseur de type 1 (métal nu) et nécessite un proces
 
 2. Clonez ce git https://github.com/chayan91300/create_macosx_vm_in_kvm.git et le cd vers le chemin.
 
+3. Exécutez jumpstart.sh pour télécharger le support d’installation pour macOS (connexion Internet requise). L’installation par défaut utilise macOS Catalina, mais vous pouvez choisir quelle version obtenir en ajoutant soit --high-sierra, --mojave, ou --catalina. Par exemple : . /jumpstart.sh --mojave
+
+4. Créez un disque dur vide en utilisant qemu-img, en changeant le nom et la taille de préférence : qemu-img create -f qcow2 Mydisk.qcow2 64G
+
+REMARQUE : Remplacez « Mydisk » par votre nom de disque préétabli. Remplacez « 64G » par votre taille de disque préférée (min. 20G).
+
+5.  Modifier basic.sh avec sudo nano basic.sh et ajouter ceci à la fin :
+
+-drive id=Systemdisk,if=none,file=Mydisk.qcow2
+-device ide-hd,bus=sata.4,drive=Systemdisk
+
+Enregistrer les modifications et quitter.
+
+REMARQUE : remplacez « Mydisk » par le nom de disque défini à l’étape précédente.
+
+6.  EXÉCUTER  . /basic.sh
+
+7. Démarrer dans macOS Catalina Installer
+
+8. Allez à « Utilitaire disque » et formatez votre disque
+
+9. Une fois que votre disque est prêt, vous pouvez installer macOS Catalina. 
+
+10. Vous avez terminé!
+
+
+
 
    
 
